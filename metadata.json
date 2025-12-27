@@ -1,0 +1,8 @@
+{
+  "name": "Balakai Daycare Center",
+  "description": "A premium, nurturing daycare center for the leaders of tomorrow. Featuring AI-powered parent activity suggestions and a modern interface.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
